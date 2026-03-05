@@ -1,0 +1,195 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>李博稠 | 个人主页</title>
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6470;
+      --accent: #0f766e;
+      --accent-2: #0b4f4a;
+      --line: #e7e5e4;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 10% 0%, #e4f2ef 0, transparent 30%),
+        radial-gradient(circle at 90% 20%, #f4e7d8 0, transparent 25%),
+        var(--bg);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 18px 46px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 22px;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: 0 10px 30px rgba(15, 118, 110, 0.08);
+    }
+
+    .avatar {
+      width: 140px;
+      height: 140px;
+      border-radius: 18px;
+      object-fit: cover;
+      border: 2px solid #d6ebe8;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .meta {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: #334155;
+      font-size: 14px;
+    }
+
+    .pill {
+      background: #f2f7f6;
+      border: 1px solid #d7e8e6;
+      border-radius: 999px;
+      padding: 4px 10px;
+    }
+
+    .cta {
+      margin-top: 14px;
+      display: inline-block;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      text-decoration: none;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-weight: 600;
+    }
+
+    .grid {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    ul { margin: 0; padding-left: 18px; }
+    li { margin: 8px 0; }
+
+    .full {
+      grid-column: 1 / -1;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .avatar {
+        width: 108px;
+        height: 108px;
+      }
+      h1 { font-size: 28px; }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <img class="avatar" src="个人头像.jpg" alt="李博稠头像" />
+      <div>
+        <h1>李博稠</h1>
+        <div class="subtitle">山东农业大学 · 生物工程（2021.09 - 至今）</div>
+        <div class="meta">
+          <span class="pill">出生年月：2001-09</span>
+          <span class="pill">籍贯：广东湛江</span>
+          <span class="pill">电话：19124804275</span>
+          <span class="pill">邮箱：1912480275@163.com</span>
+        </div>
+        <a class="cta" href="李博稠的简历.pdf" target="_blank" rel="noopener">查看完整简历（PDF）</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>教育背景</h2>
+        <ul>
+          <li>山东农业大学 生物工程（2021-09 至今）</li>
+          <li>GPA：3.57/5（前20%）</li>
+          <li>核心课程：分子生物学、生物化学、微生物学、细胞生物学、发酵工程、生物分离工程等</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>实习经历（家教）</h2>
+        <ul>
+          <li>辅导3名初三学生，成绩由基础薄弱提升至100+（满分120），考入理想高中</li>
+          <li>辅导高三数学，个别学生由60分提升至高考90+</li>
+          <li>对初一、初二学生进行分层提升与个性化辅导</li>
+        </ul>
+      </article>
+
+      <article class="card full">
+        <h2>荣誉证书</h2>
+        <ul>
+          <li>英语四级</li>
+          <li>2021-2024 连续三年校级三等优秀学生奖学金</li>
+          <li>2024-03 山东农业大学生命科学竞赛（科学探究类）二等奖</li>
+          <li>2024-08 CULSC 全国大学生生命科学竞赛省赛一等奖</li>
+          <li>2024-07 CULSC 第九届全国大学生生命科学竞赛国家级二等奖</li>
+          <li>2024-12 山东省大学生生物学大赛二等奖</li>
+        </ul>
+      </article>
+
+      <article class="card full">
+        <h2>自我评价</h2>
+        <p>
+          性格开朗，善于沟通，具备耐心和责任心。能够根据学生情况灵活调整教学策略，持续学习新方法并应用于实践。
+          在团队项目与个人任务中都能高标准完成工作，面对新挑战保持开放心态并快速适应。
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
